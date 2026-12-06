@@ -1,0 +1,256 @@
+{
+  "shop": "Brume",
+  "generated": "2026-12-06",
+  "categories": [
+    {
+      "slug": "cafes-grains",
+      "name": "Cafés en grains",
+      "emoji": "☕️",
+      "desc": "Grains fraîchement torréfiés, moulus sur demande"
+    },
+    {
+      "slug": "moulu",
+      "name": "Moulu",
+      "emoji": "🌀",
+      "desc": "Prêt à passer, directement dans le porte-filtre"
+    },
+    {
+      "slug": "capsules",
+      "name": "Capsules",
+      "emoji": "💊",
+      "desc": "Compatible machines à capsules"
+    },
+    {
+      "slug": "thes-infusions",
+      "name": "Thés & infusions",
+      "emoji": "🍵",
+      "desc": "Sélection de jardins et infusions maison"
+    },
+    {
+      "slug": "accessoires",
+      "name": "Accessoires",
+      "emoji": "⚙️",
+      "desc": "Moulins, cafetières, filtres, tasses"
+    },
+    {
+      "slug": "abonnement",
+      "name": "Abonnement",
+      "emoji": "📦",
+      "desc": "Une sélection chaque mois, sans engagement"
+    }
+  ],
+  "products": [
+    {
+      "slug": "ethiopie-yirgacheffe",
+      "title": "Éthiopie Yirgacheffe",
+      "category": "cafes-grains",
+      "tagline": "Origine unique, lavé",
+      "description": "Notes de jasmin, citron confit et bergamote. Torréfaction claire, idéale en filtre ou en Chemex.",
+      "weight": "250 g",
+      "price": 12.9,
+      "stock": 34,
+      "badges": [
+        "Torréfié cette semaine"
+      ],
+      "origin": "Éthiopie",
+      "roast": "Claire",
+      "rating": 4.8,
+      "reviews": 126,
+      "is_new": false,
+      "is_best": true
+    },
+    {
+      "slug": "colombie-huila",
+      "title": "Colombie Huila",
+      "category": "cafes-grains",
+      "tagline": "Vallée du Huila, lavé",
+      "description": "Cacao, noisette et une acidité douce. Le café de tous les jours qui pardonne aussi l'expresso.",
+      "weight": "250 g",
+      "price": 10.9,
+      "stock": 58,
+      "badges": [],
+      "origin": "Colombie",
+      "roast": "Médium",
+      "rating": 4.6,
+      "reviews": 214,
+      "is_new": false,
+      "is_best": true
+    },
+    {
+      "slug": "bresil-cerrado",
+      "title": "Brésil Cerrado",
+      "category": "cafes-grains",
+      "tagline": "Base d'expresso",
+      "description": "Gourmand, peu acide, beaucoup de corps. La base de notre assemblage maison.",
+      "weight": "1 kg",
+      "price": 27.5,
+      "stock": 22,
+      "badges": [
+        "Format pro"
+      ],
+      "origin": "Brésil",
+      "roast": "Sombre",
+      "rating": 4.5,
+      "reviews": 88,
+      "is_new": false,
+      "is_best": false
+    },
+    {
+      "slug": "decaf-brume-matin",
+      "title": "Décaféiné Brume du Matin",
+      "category": "cafes-grains",
+      "tagline": "Décaféiné à l'eau",
+      "description": "Décaféiné sans solvant, au procédé à l'eau. Cacao et amande grillée, pour les fins de soirée.",
+      "weight": "250 g",
+      "price": 11.9,
+      "stock": 17,
+      "badges": [],
+      "origin": "Pérou",
+      "roast": "Médium",
+      "rating": 4.3,
+      "reviews": 41,
+      "is_new": false,
+      "is_best": false
+    },
+    {
+      "slug": "moulu-filtre-maison",
+      "title": "Moulu Filtre Maison",
+      "category": "moulu",
+      "tagline": "Mouture filtre",
+      "description": "Même assemblage que notre maison, moulu pour filtre à papier. Sachet refermable avec valve.",
+      "weight": "250 g",
+      "price": 9.9,
+      "stock": 76,
+      "badges": [],
+      "origin": "Assemblage",
+      "roast": "Médium",
+      "rating": 4.4,
+      "reviews": 173,
+      "is_new": false,
+      "is_best": true
+    },
+    {
+      "slug": "moulu-italienne",
+      "title": "Moulu Italienne",
+      "category": "moulu",
+      "tagline": "Mouture fine",
+      "description": "Mouture fine pour cafetière italienne et machine à expresso à levier.",
+      "weight": "250 g",
+      "price": 10.5,
+      "stock": 44,
+      "badges": [],
+      "origin": "Assemblage",
+      "roast": "Sombre",
+      "rating": 4.2,
+      "reviews": 65,
+      "is_new": false,
+      "is_best": false
+    },
+    {
+      "slug": "capsules-compatibles-50",
+      "title": "Capsules Compostables — Boîte de 50",
+      "category": "capsules",
+      "tagline": "Compostables",
+      "description": "Capsules compostables, torréfaction médium. Boîte de 50, compatibles machines à capsules grand public.",
+      "weight": "50 capsules",
+      "price": 18.9,
+      "stock": 120,
+      "badges": [
+        "Compostable"
+      ],
+      "origin": "Assemblage",
+      "roast": "Médium",
+      "rating": 4.1,
+      "reviews": 97,
+      "is_new": false,
+      "is_best": false
+    },
+    {
+      "slug": "the-vert-sencha",
+      "title": "Thé Vert Sencha",
+      "category": "thes-infusions",
+      "tagline": "Jardin de Shizuoka",
+      "description": "Végétal, iodé, une pointe d'umami. Infusion à 70 °C, deux minutes.",
+      "weight": "100 g",
+      "price": 13.5,
+      "stock": 29,
+      "badges": [],
+      "origin": "Japon",
+      "roast": "—",
+      "rating": 4.7,
+      "reviews": 54,
+      "is_new": true,
+      "is_best": false
+    },
+    {
+      "slug": "infusion-nuit-calme",
+      "title": "Infusion Nuit Calme",
+      "category": "thes-infusions",
+      "tagline": "Sans théine",
+      "description": "Verveine, tilleul, camomille et fleur d'oranger. Mélange maison, sans théine.",
+      "weight": "120 g",
+      "price": 8.9,
+      "stock": 47,
+      "badges": [],
+      "origin": "Assemblage",
+      "roast": "—",
+      "rating": 4.5,
+      "reviews": 38,
+      "is_new": true,
+      "is_best": false
+    },
+    {
+      "slug": "moulin-manuel-acier",
+      "title": "Moulin Manuel Acier",
+      "category": "accessoires",
+      "tagline": "Meules coniques",
+      "description": "Meules coniques en acier trempé, réglage de mouture par crans. Corps en inox brossé.",
+      "weight": "Unité",
+      "price": 44.0,
+      "stock": 12,
+      "badges": [],
+      "origin": "—",
+      "roast": "—",
+      "rating": 4.6,
+      "reviews": 71,
+      "is_new": false,
+      "is_best": true
+    },
+    {
+      "slug": "cafetiere-piston-600",
+      "title": "Cafetière à Piston 600 ml",
+      "category": "accessoires",
+      "tagline": "Verre borosilicate",
+      "description": "Corps en verre borosilicate, filtre inox réutilisable. Passe au lave-vaisselle.",
+      "weight": "600 ml",
+      "price": 24.5,
+      "stock": 31,
+      "badges": [],
+      "origin": "—",
+      "roast": "—",
+      "rating": 4.4,
+      "reviews": 59,
+      "is_new": false,
+      "is_best": false
+    },
+    {
+      "slug": "abonnement-decouverte",
+      "title": "Abonnement Découverte",
+      "category": "abonnement",
+      "tagline": "Une origine par mois",
+      "description": "Chaque mois une origine différente, 250 g, moulue à votre convenance. Sans engagement, résiliable en un clic.",
+      "weight": "250 g / mois",
+      "price": 14.9,
+      "stock": 999,
+      "badges": [
+        "Sans engagement"
+      ],
+      "origin": "Variable",
+      "roast": "Variable",
+      "rating": 4.9,
+      "reviews": 143,
+      "is_new": true,
+      "is_best": true
+    }
+  ]
+}
